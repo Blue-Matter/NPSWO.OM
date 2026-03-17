@@ -1,0 +1,14 @@
+Package: NPSWO.OM
+Title: Operating Models for the North Pacific Swordfish MSE
+Version: 0.0.0.9000
+Authors@R: 
+    c(person("Adrian", "Hordyk", , "adrian@bluematterscience.com", role = c("aut", "cre")),
+    person("Rebecca", "Scott", , "rscott@bluematterscience.com", role = c("aut")))
+Description: A repository for OM objects for the NPSWO MSE
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
+LazyData: true
